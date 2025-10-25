@@ -1,0 +1,24 @@
+config.json 参数说明：
+image_path: 图像文件路径
+
+output_width: 输出图像宽度
+
+output_height: 输出图像高度
+
+start_x: 绘制起始X坐标
+
+start_y: 绘制起始Y坐标
+
+uids: 用户ID列表
+
+maintenance_interval: 维护循环间隔（秒）
+
+token_cooldown: 令牌冷却时间（秒）
+
+token_refresh_interval: 令牌刷新间隔（秒）
+
+pixels_per_batch: 每批处理的像素数量
+
+full_sync_interval: 全量同步间隔（迭代次数）
+
+pixel_request_delay: 像素请求间隔（毫秒）- 新增

@@ -1,0 +1,12 @@
+{
+    "image_path": "logo.png",
+    "output_width": 60,
+    "output_height": 60,
+    "start_x": 332,
+    "start_y": 530,
+    "uids": [566665],
+    "maintenance_interval": 2,
+    "token_refresh_interval": 30000,
+    "board_sync_interval": 50,
+    "ignore_white": false
+}
